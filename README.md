@@ -19,8 +19,9 @@ Fabric_automation_activity/
 ├── fabfile.py          # Main automation script
 ├── password.txt        # SSH password (do not share)
 ├── mysql_password.txt  # MySQL root password (do not share)
-├── school_db.sql      # SQL dump file
+├── school_db_dump.sql      # SQL dump file
 |__ requirements.txt    # requirements
+|__ .gitignore          # add password.txt and mysql_password.txt
 └── README.md
 ```
 
